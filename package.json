@@ -1,7 +1,7 @@
 {
   "name": "bot-whatsapp",
   "version": "1.0.0",
-  "description": "Bot WhatsApp Baileys",
+  "description": "Bot WhatsApp Baileys 24h/24 sur Render",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -11,7 +11,8 @@
     "@whiskeysockets/baileys": "^6.7.8",
     "@hapi/boom": "^10.0.1",
     "pino": "^8.21.0",
-    "qrcode-terminal": "^0.12.0"
+    "qrcode-terminal": "^0.12.0",
+    "express": "^4.19.2"
   },
   "engines": {
     "node": "20.x"
